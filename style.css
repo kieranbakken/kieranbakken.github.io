@@ -236,3 +236,11 @@ body{overflow-x:hidden}
 .car-proc.single{margin-bottom:40px}
 
 .banner img,.banner .ph{object-position:50% 58%}
+
+.top2 figure{margin:0}
+.top2 figcaption{font-style:italic;text-align:center;margin-top:10px;color:var(--mute);font-size:16px}
+.banner.foot{margin:80px 0 0}
+.banner.foot img,.banner.foot .ph{aspect-ratio:16/9;object-position:50% 50%}
+
+.banner.top{margin:0 0 48px}
+.about2.solo{display:block;max-width:760px;margin:0 auto 72px}
